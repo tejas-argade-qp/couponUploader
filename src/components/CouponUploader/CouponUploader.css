@@ -1,0 +1,119 @@
+.container{
+  width:700px;
+  margin:40px auto;
+  font-family:Arial;
+  text-align:center;
+}
+
+.title{
+  margin-bottom:20px;
+  color:#333;
+}
+
+.uploadBox{
+  background:#f7f9fc;
+  padding:20px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  margin-bottom:20px;
+}
+
+.uploadLabel{
+  font-weight:bold;
+  display:block;
+  margin-bottom:10px;
+}
+
+input[type=file]{
+  cursor:pointer;
+}
+
+.uploadBtn{
+  margin-top:20px;
+  padding:12px 20px;
+  background:#4CAF50;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.uploadBtn:hover{
+  background:#43a047;
+}
+
+.uploadBtn:disabled{
+  background:#aaa;
+  cursor:not-allowed;
+}
+
+.errorBox{
+  background:#ffe6e6;
+  border:1px solid #ffb3b3;
+  padding:10px;
+  margin-top:10px;
+  border-radius:5px;
+  color:#cc0000;
+}
+
+.messageBox{
+  margin-top:15px;
+  padding:10px;
+  background:#e8f5e9;
+  border:1px solid #a5d6a7;
+  border-radius:5px;
+  color:#2e7d32;
+}
+
+.couponTable{
+  width:100%;
+  margin-top:20px;
+  border-collapse:collapse;
+}
+
+.couponTable th{
+  background:#4CAF50;
+  color:white;
+  padding:10px;
+}
+
+.couponTable td{
+  padding:10px;
+  border-bottom:1px solid #ddd;
+}
+
+.couponTable tr:hover{
+  background:#f1f1f1;
+}
+
+.dropZone{
+  border:2px dashed #bbb;
+  padding:30px;
+  border-radius:10px;
+  background:#fafafa;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.dropZone p{
+  margin:5px 0;
+  color:#555;
+}
+
+.activeDrop{
+  border-color:#4CAF50;
+  background:#e8f5e9;
+}
+
+.fileName{
+  margin-top:10px;
+  font-weight:bold;
+  color:#333;
+}
+
+.countInfo{
+  margin-top:10px;
+  font-weight:bold;
+}
